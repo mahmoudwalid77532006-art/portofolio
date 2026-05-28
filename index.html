@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mahmoud Walid | Backend Developer System</title>
+    <meta name="description" content="Backend Laravel Developer | GDG Best Member | NTI Corporate Trainee | Zagazig University CS Student">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Fira+Code:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ==================== LOADING SCREEN ==================== -->
+    <div class="loading-screen" id="loading-screen">
+        <div class="loading-content">
+            <div class="loading-logo">MAHMOUD<span class="neon-dot">.sys</span></div>
+            <div class="loading-bar-wrap">
+                <div class="loading-bar" id="loading-bar"></div>
+            </div>
+            <div class="loading-status" id="loading-status">INITIALIZING SYSTEM...</div>
+            <div class="loading-sub">BACKEND_CORE v2.0 // ZAGAZIG_NODE</div>
+        </div>
+    </div>
+
+    <canvas id="cyber-particles"></canvas>
+    <div class="cyber-cursor" id="cc-ring"></div>
+    <div class="cyber-cursor-dot" id="cc-dot"></div>
+
+    <!-- ==================== NAVBAR ==================== -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container-wide">
+            <a href="#home" class="nav-logo"><i class="fa-solid fa-terminal"></i> MAHMOUD<span class="neon-dot">.sys</span></a>
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#home"       class="nav-link active">// 01. home</a>
+                <a href="#about"      class="nav-link">// 02. about</a>
+                <a href="#experience" class="nav-link">// 03. experience</a>
+                <a href="#skills"     class="nav-link">// 04. skills</a>
+                <a href="#honors"     class="nav-link">// 05. honors</a>
+                <a href="#projects"   class="nav-link">// 06. projects</a>
+                <a href="#contact"    class="nav-link">// 07. contact</a>
+            </nav>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <section id="home" class="hero-section full-screen">
+        <div class="container-wide hero-grid">
+            <div class="hero-content reveal">
+                <div class="status-tag">
+                    <span class="pulse-radar"></span> HOST://ZAGAZIG_UNIVERSITY_NODE_2026
+                </div>
+                <h1 class="hero-title">MAHMOUD <span class="neon-text">WALID</span></h1>
+                <p class="hero-subtitle">Backend Laravel Developer</p>
+                <div class="terminal-container">
+                    <div class="terminal-header">
+                        <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+                        <span class="terminal-title">bash — core_kernel.sh</span>
+                    </div>
+                    <div class="terminal-body">
+                        <p class="terminal-line"><span class="t-purple">root@mahmoud:~#</span> sys_initialize --verbose</p>
+                        <p class="terminal-output"><span id="typing-text"></span><span class="terminal-cursor">█</span></p>
+                    </div>
+                </div>
+                <p class="hero-text">
+                    Second-year Computer Science student at Zagazig University. NTI Corporate Trainee and GDG Best Member. Engineering high-performance backend systems with Laravel, microservices, and absolute database integrity.
+                </p>
+                <div class="hero-actions">
+                    <a href="#contact" class="cyber-btn btn-outline glow-btn">
+    CONNECT_PORT
+</a>
+                    <a href="mahmoud_walid_cv.html"class="cyber-btn btn-outline" target="_blank">view_cv</a>
+
+                </div>
+                <div class="hero-socials">
+                    <a href="https://www.linkedin.com/in/mahmoud-walidd/" target="_blank" class="social-icon" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://github.com/mahmoudwalid77532006-art"  target="_blank" class="social-icon" title="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="mailto:mahmoud.walid.dev@gmail.com" class="social-icon" title="Email"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+
+            <div class="hero-image-container reveal">
+                <div class="cyber-profile-card-huge">
+                    <div class="corner-tl"></div><div class="corner-tr"></div>
+                    <div class="corner-bl"></div><div class="corner-br"></div>
+                    <div class="image-wrapper">
+                        <img src="./photo_2026-05-21_17-04-56.jpg" alt="Mahmoud Walid">
+                    </div>
+                    <div class="tech-tag">SYSTEM_ARCH_v2.0</div>
+                    <div class="gdg-badge"><i class="fas fa-award"></i> GDG BEST MEMBER</div>
+                </div>
+                <div class="hero-stats">
+                    <div class="hero-stat">
+                        <span class="stat-num" data-target="10">0</span>
+                        <span class="stat-label">Projects</span>
+                    </div>
+                    <div class="hero-stat">
+                        <span class="stat-num" data-target="3">0</span>
+                        <span class="stat-label">Certifications</span>
+                    </div>
+                    <div class="hero-stat">
+                        <span class="stat-num" data-target="2">0</span>
+                        <span class="stat-label">Internships</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">// SCROLL_DOWN_TO_VIEW</div>
+    </section>
+
+    <!-- ==================== ABOUT SECTION ==================== -->
+    <section id="about" class="about-section full-screen">
+        <canvas class="section-flow-canvas" id="flow-about"></canvas>
+        <div class="container-wide">
+            <div class="section-header reveal">
+                <p class="section-label">// SYSTEM_BIOGRAPHY</p>
+                <h2>&lt;02. ABOUT_THE_CORE&gt;</h2>
+                <div class="cyber-line-decor"></div>
+            </div>
+            <div class="about-advanced-grid">
+                <div class="about-terminal-panel reveal">
+                    <div class="panel-header">// IDENTITY_CONFIGURATION</div>
+                    <div class="panel-body">
+                        <p class="code-comment"># Identity configuration parameters</p>
+                        <p class="code-row"><span class="c-key">name:</span>          <span class="c-val">"Mahmoud Walid"</span></p>
+                        <p class="code-row"><span class="c-key">role:</span>          <span class="c-val">"Backend Laravel Developer"</span></p>
+                        <p class="code-row"><span class="c-key">university:</span>    <span class="c-val">"Zagazig University — CS Dept."</span></p>
+                        <p class="code-row"><span class="c-key">academic_year:</span> <span class="c-val">2</span></p>
+                        <p class="code-row"><span class="c-key">location:</span>      <span class="c-val">"Zagazig, Egypt"</span></p>
+                        <br>
+                        <p class="code-comment"># Professional recognitions & training</p>
+                        <p class="code-row"><span class="c-key">gdg_status:</span>   <span class="c-green">"Best Member"</span></p>
+                        <p class="code-row"><span class="c-key">nti_training:</span> <span class="c-green">"Corporate Trainee — Verified"</span></p>
+                        <p class="code-row"><span class="c-key">availability:</span> <span class="c-green">"Open for opportunities"</span></p>
+                        <br>
+                        <p class="code-comment"># Core focus areas</p>
+                        <p class="code-row"><span class="c-key">stack:</span>        <span class="c-val">["Laravel", "PHP", "MySQL", "REST APIs"]</span></p>
+                        <p class="code-row"><span class="c-key">interests:</span>   <span class="c-val">["Architecture Design", "DB Optimization", "API Security"]</span></p>
+                    </div>
+                </div>
+                <div class="about-right-panel reveal">
+                    <div class="about-bio">
+                        <p>Backend engineer with a passion for building <strong>scalable, secure, and high-performance systems</strong>. Currently pursuing my CS degree at Zagazig University while applying real-world engineering practices through NTI Corporate Training and the GDG community.</p>
+                        <p style="margin-top: 16px;">Recognized as <strong>GDG Best Member</strong>, bringing world-class perspective to every architecture decision, database design, and API endpoint I craft.</p>
+                    </div>
+                    <div class="about-stats-panel">
+                        <div class="stat-row">
+                            <div class="stat-info"><span>SYSTEM_EFFICIENCY</span><span>98%</span></div>
+                            <div class="stat-bar"><div class="stat-progress" style="width: 0%;" data-width="98%"></div></div>
+                        </div>
+                        <div class="stat-row">
+                            <div class="stat-info"><span>API_SECURITY_PROTOCOL</span><span>95%</span></div>
+                            <div class="stat-bar"><div class="stat-progress" style="width: 0%;" data-width="95%"></div></div>
+                        </div>
+                        <div class="stat-row">
+                            <div class="stat-info"><span>LARAVEL_OPTIMIZATION</span><span>92%</span></div>
+                            <div class="stat-bar"><div class="stat-progress" style="width: 0%;" data-width="92%"></div></div>
+                        </div>
+                        <div class="stat-row">
+                            <div class="stat-info"><span>DATABASE_ARCHITECTURE</span><span>90%</span></div>
+                            <div class="stat-bar"><div class="stat-progress" style="width: 0%;" data-width="90%"></div></div>
+                        </div>
+                    </div>
+                    <div class="about-tech-tags">
+                        <span>Laravel</span><span>PHP</span><span>MySQL</span><span>REST APIs</span>
+                        <span>Git</span><span>MVC</span><span>Docker</span><span>+3 more</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== EXPERIENCE SECTION ==================== -->
+    <section id="experience" class="experience-section">
+        <canvas class="section-flow-canvas" id="flow-exp"></canvas>
+        <div class="container-wide">
+            <div class="section-header reveal">
+                <p class="section-label">// CAREER_PATH</p>
+                <h2>&lt;03. SYSTEM_TIMELINE&gt;</h2>
+                <div class="cyber-line-decor"></div>
+            </div>
+            <div class="timeline-wrapper">
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">2025 — Present</div>
+                    <div class="timeline-card">
+                        <div class="tc-header">
+                            <div class="tc-logo gdg-logo"><i class="fab fa-google"></i></div>
+                            <div>
+                                <span class="tc-badge active-badge">ACTIVE</span>
+                                <h3>Best Member</h3>
+                                <p class="tc-org">Google Developer Group (GDG) · Zagazig, Egypt</p>
+                            </div>
+                        </div>
+                        <div class="tc-preview">Contributing to GDG community by leading technical workshops, mentoring junior developers, and promoting Google technologies...</div>
+                        <div class="tc-achievements">
+                            <p class="tc-ach-title">// KEY_ACHIEVEMENTS</p>
+                            <ul>
+                                <li>Awarded <strong>Best Member</strong> recognition for outstanding contributions</li>
+                                <li>Organized and co-hosted developer workshops and hackathons</li>
+                                <li>Mentored students in backend development and API design</li>
+                                <li>Represented GDG at regional tech events and conferences</li>
+                            </ul>
+                        </div>
+                        <div class="tc-tags"><span>Community</span><span>Leadership</span><span>Workshops</span></div>
+                    </div>
+                </div>
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">Jan 2026 — Mar 2026</div>
+                    <div class="timeline-card">
+                        <div class="tc-header">
+                            <div class="tc-logo nti-logo"><i class="fas fa-network-wired"></i></div>
+                            <div>
+                                <span class="tc-badge">COMPLETED</span>
+                                <h3>Corporate Trainee</h3>
+                                <p class="tc-org">National Telecommunication Institute (NTI) · Egypt</p>
+                            </div>
+                        </div>
+                        <div class="tc-preview">Intensive corporate training program focused on Laravel full-stack development, database design, and production-grade API architecture...</div>
+                        <div class="tc-achievements">
+                            <p class="tc-ach-title">// TRAINING_OUTCOMES</p>
+                            <ul>
+                                <li>Mastered Laravel MVC architecture and Blade templating</li>
+                                <li>Built RESTful APIs with authentication and security protocols</li>
+                                <li>Engineered optimized relational database schemas</li>
+                                <li>Developed end-to-end debugging and performance tuning skills</li>
+                            </ul>
+                        </div>
+                        <div class="tc-tags"><span>Laravel</span><span>REST APIs</span><span>MySQL</span></div>
+                    </div>
+                </div>
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">Sep 2024 — Present</div>
+                    <div class="timeline-card">
+                        <div class="tc-header">
+                            <div class="tc-logo uni-logo"><i class="fas fa-graduation-cap"></i></div>
+                            <div>
+                                <span class="tc-badge active-badge">ACTIVE</span>
+                                <h3>CS Student — Year 2</h3>
+                                <p class="tc-org">Faculty of Computers & Information · Zagazig University</p>
+                            </div>
+                        </div>
+                        <div class="tc-preview">Pursuing Bachelor of Science in Computer Science with focus on algorithms, data structures, and software engineering principles...</div>
+                        <div class="tc-achievements">
+                            <p class="tc-ach-title">// ACADEMIC_CORE</p>
+                            <ul>
+                                <li>Advanced Algorithms and Data Structures — C++ Implementation</li>
+                                <li>Database Systems Design and Optimization</li>
+                                <li>Software Engineering and System Architecture</li>
+                                <li>Object-Oriented Programming and Design Patterns</li>
+                            </ul>
+                        </div>
+                        <div class="tc-tags"><span>Algorithms</span><span>OOP</span><span>Software Eng.</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SKILLS SECTION ==================== -->
+    <section id="skills" class="skills-section">
+        <canvas class="section-flow-canvas" id="flow-skills"></canvas>
+        <div class="container-wide">
+            <div class="section-header reveal">
+                <p class="section-label">// TECHNICAL_CAPABILITIES</p>
+                <h2>&lt;04. INFRASTRUCTURE_STACK&gt;</h2>
+                <div class="cyber-line-decor"></div>
+            </div>
+            <p class="skills-intro reveal">A dynamic arsenal of tools, languages, and frameworks powering high-performance backend systems.</p>
+            <div class="skills-large-grid">
+                <div class="skill-hexagon reveal"><i class="fab fa-php"></i><h3>PHP ENGINE</h3><span class="box-version">v8.3</span></div>
+                <div class="skill-hexagon reveal"><i class="fab fa-laravel"></i><h3>LARAVEL FW</h3><span class="box-version">v11.x</span></div>
+                <div class="skill-hexagon reveal"><i class="fas fa-database"></i><h3>MYSQL SERVER</h3><span class="box-version">v8.0</span></div>
+                <div class="skill-hexagon reveal"><i class="fab fa-git-alt"></i><h3>GIT CONTROL</h3><span class="box-version">CORE</span></div>
+                <div class="skill-hexagon reveal"><i class="fas fa-code"></i><h3>REST APIs</h3><span class="box-version">JWT/Auth</span></div>
+                <div class="skill-hexagon reveal"><i class="fab fa-docker"></i><h3>DOCKER</h3><span class="box-version">CONTAINER</span></div>
+                <div class="skill-hexagon reveal"><i class="fab fa-js-square"></i><h3>JAVASCRIPT</h3><span class="box-version">ES2024</span></div>
+                <div class="skill-hexagon reveal"><i class="fab fa-github"></i><h3>GITHUB CI</h3><span class="box-version">ACTIONS</span></div>
+            </div>
+            <div class="skills-proficiency reveal">
+                <div class="prof-item">
+                    <div class="prof-info"><span>Backend Development</span><span>95%</span></div>
+                    <div class="prof-bar"><div class="prof-fill" data-width="95%"></div></div>
+                </div>
+                <div class="prof-item">
+                    <div class="prof-info"><span>Database Design</span><span>90%</span></div>
+                    <div class="prof-bar"><div class="prof-fill" data-width="90%"></div></div>
+                </div>
+                <div class="prof-item">
+                    <div class="prof-info"><span>API Architecture</span><span>92%</span></div>
+                    <div class="prof-bar"><div class="prof-fill" data-width="92%"></div></div>
+                </div>
+                <div class="prof-item">
+                    <div class="prof-info"><span>Frontend (HTML/CSS/JS)</span><span>80%</span></div>
+                    <div class="prof-bar"><div class="prof-fill" data-width="80%"></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== HONORS SECTION ==================== -->
+    <section id="honors" class="honors-section">
+        <div class="container-wide">
+            <div class="section-header reveal">
+                <p class="section-label">// RECOGNITION_LOG</p>
+                <h2>&lt;05. HONORS_&amp;_ACHIEVEMENTS&gt;</h2>
+                <div class="cyber-line-decor"></div>
+            </div>
+            <p class="honors-intro reveal">Milestones that mark the journey of continuous growth and global impact.</p>
+
+            <div class="honors-grid">
+
+                <!-- CARD 1: GDG — Click opens image modal -->
+                <div class="honor-img-card reveal"
+                     data-img="./photo_2026-05-25_01-43-26.jpg"
+                     data-title="// GDG_BEST_MEMBER // CERTIFICATE_AUTHENTICATED"
+                     data-footer="GDG Zagazig Chapter · 2025 · VERIFIED_CREDENTIAL">
+                    <div class="hic-front">
+                        <div class="hic-corner tl"></div><div class="hic-corner tr"></div>
+                        <div class="hic-corner bl"></div><div class="hic-corner br"></div>
+                        <div class="hic-scan"></div>
+                        <div class="fc-badge-wrap">
+                            <div class="fc-icon"><i class="fas fa-award"></i></div>
+                            <span class="fc-year">2025</span>
+                            <span class="fc-category">GDG · Zagazig</span>
+                        </div>
+                        <h3>GDG Best Member</h3>
+                        <p>Recognized as the best contributing member in the Google Developer Group community.</p>
+                        <div class="fc-tags"><span>Leadership</span><span>Community</span><span>Impact</span></div>
+                        <div class="hic-click-hint">
+                            <i class="fas fa-image"></i> CLICK TO VIEW CERTIFICATE
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CARD 2: NTI — Click opens image modal -->
+                <div class="honor-img-card reveal"
+                     data-img="./WhatsApp Image 2026-05-28 at 11.25.28 AM.jpeg"
+                     data-title="// NTI_CORPORATE_CERTIFICATE // AUTHENTICATED"
+                     data-footer="National Telecommunication Institute · 2026 · VERIFIED">
+                    <div class="hic-front">
+                        <div class="hic-corner tl"></div><div class="hic-corner tr"></div>
+                        <div class="hic-corner bl"></div><div class="hic-corner br"></div>
+                        <div class="hic-scan"></div>
+                        <div class="fc-badge-wrap">
+                            <div class="fc-icon"><i class="fas fa-certificate"></i></div>
+                            <span class="fc-year">2026</span>
+                            <span class="fc-category">NTI Egypt</span>
+                        </div>
+                        <h3>NTI Corporate Certificate</h3>
+                        <p>Full-Stack Laravel training with production-grade backend architecture and API engineering.</p>
+                        <div class="fc-tags"><span>Laravel</span><span>Full-Stack</span><span>Certified</span></div>
+                        <div class="hic-click-hint">
+                            <i class="fas fa-image"></i> CLICK TO VIEW CERTIFICATE
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CARD 3: Academic — keeps original flip -->
+                <div class="flip-card reveal">
+                    <div class="flip-card-inner">
+                        
+                        <div class="flip-card-front">
+                            <div class="fc-badge-wrap">
+                                <div class="fc-icon"><i class="fas fa-graduation-cap"></i></div>
+                                <span class="fc-year">2024</span>
+                                <span class="fc-category">Zagazig University</span>
+                            </div>
+                            <h3>Academic Excellence</h3>
+                            <p>Pursuing CS at Zagazig University while simultaneously mastering real-world backend systems.</p>
+                            <div class="fc-tags"><span>CS Degree</span><span>Algorithms</span><span>Systems</span></div>
+                            <div class="fc-flip-hint">Click to flip for details</div>
+                        </div>
+                        <div class="flip-card-back">
+                            <h4>// ACADEMIC_RECORD</h4>
+                            <ul>
+                                <li>▸ Faculty of Computers & Information — CS Dept.</li>
+                                <li>▸ Year 2 — In Progress (2024 – 2028)</li>
+                                <li>▸ Excelling in Algorithms & Data Structures</li>
+                                <li>▸ Balancing academics with active industry work</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+            </div><!-- /honors-grid -->
+
+            <div class="honors-stats reveal">
+                <div class="h-stat"><span class="h-stat-num">2+</span><span class="h-stat-label">Global Programs</span></div>
+                <div class="h-stat"><span class="h-stat-num">3+</span><span class="h-stat-label">Certifications</span></div>
+                <div class="h-stat"><span class="h-stat-num">1</span><span class="h-stat-label">Best Member Award</span></div>
+                <div class="h-stat"><span class="h-stat-num">10+</span><span class="h-stat-label">Projects Built</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== PROJECTS SECTION — WEAPON CYCLE ==================== -->
+    <section id="projects" class="projects-section">
+        <div class="container-wide">
+            <div class="section-header reveal">
+                <p class="section-label">// DEPLOYED_SYSTEMS</p>
+                <h2>&lt;06. ARCHITECTURAL_REPOS&gt;</h2>
+                <div class="cyber-line-decor"></div>
+            </div>
+
+            <div class="weapon-cycle-wrap reveal">
+
+                <!-- HUD Top Bar -->
+                <div class="wc-hud-bar">
+                    <div class="wc-hud-left">
+                        <span class="wc-hud-dot"></span>
+                        <span class="wc-hud-label">WEAPON_SELECT // SYSTEM_MODULE</span>
+                    </div>
+                    <div class="wc-hud-right">
+                        <span class="wc-counter">MODULE <span id="wc-cur">01</span> / <span id="wc-tot">06</span></span>
+                        <span class="wc-key-hint">← → KEYS</span>
+                    </div>
+                </div>
+
+                <!-- Weapon Slots Stage -->
+                <div class="wc-stage">
+                    <div class="wc-stage-line"></div>
+                    <button class="wc-arrow" id="wc-prev" aria-label="Previous">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <div class="wc-slots" id="wc-slots">
+                        <!-- Rendered by JS -->
+                    </div>
+                    <button class="wc-arrow" id="wc-next" aria-label="Next">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+
+                <!-- Nav Dots -->
+                <div class="wc-dots-bar">
+                    <div class="wc-dots" id="wc-dots"></div>
+                </div>
+
+                <!-- Detail Panel -->
+                <div class="wc-detail-panel" id="wc-detail-panel">
+                    <div class="wcdp-left" id="wcdp-left"></div>
+                    <div class="wcdp-right" id="wcdp-right"></div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== CONTACT SECTION ==================== -->
+    <section id="contact" class="contact-section full-screen">
+        <canvas class="section-flow-canvas" id="flow-contact"></canvas>
+        <div class="container-wide">
+            <div class="section-header reveal">
+                <p class="section-label">// INITIATE_HANDSHAKE</p>
+                <h2>&lt;07. SECURE_CONNECTION_PORT&gt;</h2>
+                <div class="cyber-line-decor"></div>
+            </div>
+            <p class="contact-intro reveal">Have a project in mind? Let's build something extraordinary together.</p>
+            <div class="contact-layout reveal">
+                <div class="contact-form-panel">
+                    <div class="form-header">// NEW_CONNECTION_REQUEST</div>
+                    <div class="contact-form" id="contact-form">
+                        <div class="form-group">
+                            <label class="form-label">Your Name</label>
+                            <input type="text" class="form-input" id="form-name" placeholder="IDENTIFIER_STRING" />
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Email Address</label>
+                            <input type="email" class="form-input" id="form-email" placeholder="USER@DOMAIN.NET" />
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">What's this about?</label>
+                            <div class="form-radio-group">
+                                <label class="radio-option"><input type="radio" name="subject" value="Project" checked /><span>Project</span></label>
+                                <label class="radio-option"><input type="radio" name="subject" value="Collaboration" /><span>Collaboration</span></label>
+                                <label class="radio-option"><input type="radio" name="subject" value="Mentorship" /><span>Mentorship</span></label>
+                                <label class="radio-option"><input type="radio" name="subject" value="Just Chat" /><span>Just Chat</span></label>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Tell me about your idea...</label>
+                            <textarea class="form-input form-textarea" id="form-message" placeholder="TRANSMIT_DATA_PAYLOAD..." maxlength="500"></textarea>
+                            <div class="char-count"><span id="char-count">0</span>/500</div>
+                        </div>
+                        <button class="cyber-btn btn-neon form-submit" id="form-submit" onclick="handleFormSubmit()">
+                            TRANSMIT_MESSAGE()
+                        </button>
+                    </div>
+                    <div class="form-success" id="form-success" style="display:none;">
+                        <div class="success-icon">✓</div>
+                        <h3>Message Transmitted!</h3>
+                        <p>Signal received. I'll respond within 24 hours.</p>
+                        <button class="cyber-btn btn-outline" onclick="resetForm()">SEND_ANOTHER()</button>
+                    </div>
+                </div>
+                <div class="terminal-comms">
+                    <div class="comms-header">COMMS_ESTABLISHED // LINK_ACTIVE</div>
+                    <div class="comms-body">
+                        <div class="comms-row">
+                            <i class="fas fa-envelope"></i>
+                            <div><span class="comms-label">SECURE_MAIL</span><a href="mailto:mahmoud.walid.dev@gmail.com">mahmoud.walid.dev@gmail.com</a></div>
+                        </div>
+                        <div class="comms-row">
+                            <i class="fas fa-phone"></i>
+                            <div><span class="comms-label">TEL_ROUTING</span><a href="tel:+201272982447">+20 127 298 2447</a></div>
+                        </div>
+                        <div class="comms-row">
+                            <i class="fab fa-linkedin-in"></i>
+                            <div><span class="comms-label">LINKEDIN_NODE</span><a href="https://www.linkedin.com/in/mahmoud-walidd/" target="_blank">Connect professionally →</a></div>
+                        </div>
+                        <div class="comms-row">
+                            <i class="fab fa-github"></i>
+                            <div><span class="comms-label">GITHUB_REPO</span><a href="https://github.com/mahmoudwalid77532006-art" target="_blank">Check my code →</a></div>
+                        </div>
+                        <div class="comms-status">
+                            <span class="pulse-radar"></span> Available for backend projects & collaborations
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="footer">
+        <div class="container-wide footer-content">
+            <p>// NODE_STATUS: ONLINE // © 2026 Mahmoud Walid. Built for High-Performance.</p>
+            <div class="footer-socials">
+                <a href="https://www.linkedin.com/in/mahmoud-walidd/" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://github.com/mahmoudwalid77532006-art" target="_blank"><i class="fab fa-github"></i></a>
+                <a href="mailto:mahmoud.walid.dev@gmail.com"><i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== CERTIFICATE IMAGE MODAL ==================== -->
+    <div class="cert-modal-overlay" id="cert-modal">
+        <div class="cert-modal-box">
+            <div class="cert-modal-header">
+                <span id="cert-modal-title">// CERTIFICATE_VIEW</span>
+                <button class="cert-modal-close" id="cert-modal-close">✕ CLOSE</button>
+            </div>
+            <div class="cert-modal-img-wrap">
+                <div class="cert-placeholder" id="cert-placeholder">
+                    <div class="cert-ph-inner">
+                        <i class="fas fa-award cert-ph-icon"></i>
+                        <div class="cert-ph-title" id="cert-ph-title">CERTIFICATE</div>
+                        <div class="cert-ph-sub">// IMAGE LOADING...</div>
+                    </div>
+                </div>
+                <img src="" id="cert-modal-img" alt="Certificate" style="display:none;">
+            </div>
+            <div class="cert-modal-footer">
+                <span id="cert-modal-footer-text">CREDENTIAL // AUTHENTICATED</span>
+                <span class="cert-modal-pulse"><span class="pulse-radar"></span> VERIFIED</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

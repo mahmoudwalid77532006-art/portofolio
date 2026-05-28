@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mahmoud Walid – Backend Developer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap" rel="stylesheet"/>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Lato', sans-serif;
+      font-size: 10.5pt;
+      color: #111;
+      background: #fff;
+      padding: 0;
+    }
+
+    .page {
+      max-width: 750px;
+      margin: 0 auto;
+      padding: 42px 52px;
+      background: #fff;
+    }
+
+    /* ── NAME BLOCK ── */
+    .name {
+      text-align: center;
+      font-size: 22pt;
+      font-weight: 900;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+
+    .contact-line {
+      text-align: center;
+      font-size: 9.5pt;
+      color: #333;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 0;
+      margin-bottom: 4px;
+    }
+
+    .contact-line span {
+      padding: 0 8px;
+      border-right: 1px solid #999;
+    }
+    .contact-line span:last-child { border-right: none; }
+
+    .contact-line a {
+      color: #1a1a8c;
+      text-decoration: none;
+    }
+    .contact-line a:hover { text-decoration: underline; }
+
+    /* ── DIVIDER ── */
+    hr {
+      border: none;
+      border-top: 1.5px solid #111;
+      margin: 10px 0 6px;
+    }
+
+    hr.thin {
+      border-top: 0.5px solid #bbb;
+      margin: 5px 0;
+    }
+
+    /* ── SECTION TITLE ── */
+    .section {
+      margin-top: 14px;
+    }
+
+    .section-title {
+      font-size: 10.5pt;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 1.2px;
+      margin-bottom: 6px;
+    }
+
+    /* ── SUMMARY ── */
+    .summary p {
+      font-size: 10pt;
+      line-height: 1.65;
+      color: #222;
+    }
+
+    /* ── EXPERIENCE ENTRY ── */
+    .entry {
+      margin-bottom: 10px;
+    }
+
+    .entry-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+    }
+
+    .entry-title {
+      font-weight: 700;
+      font-size: 10.5pt;
+    }
+
+    .entry-date {
+      font-size: 10pt;
+      color: #333;
+      white-space: nowrap;
+    }
+
+    .entry-org {
+      font-size: 10pt;
+      font-style: italic;
+      color: #333;
+      margin-bottom: 3px;
+    }
+
+    .entry ul {
+      margin-left: 16px;
+      margin-top: 3px;
+    }
+
+    .entry ul li {
+      font-size: 10pt;
+      line-height: 1.6;
+      color: #222;
+      margin-bottom: 1px;
+    }
+
+    /* ── PROJECTS ── */
+    .project-entry {
+      margin-bottom: 7px;
+    }
+
+    .project-entry .entry-header {
+      align-items: baseline;
+    }
+
+    .project-link {
+      font-size: 9.5pt;
+      color: #1a1a8c;
+      text-decoration: none;
+    }
+    .project-link:hover { text-decoration: underline; }
+
+    /* ── SKILLS ── */
+    .skills-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 2px;
+    }
+
+    .skills-table td {
+      font-size: 10pt;
+      padding: 2px 0;
+      vertical-align: top;
+      line-height: 1.6;
+    }
+
+    .skills-table td:first-child {
+      font-weight: 700;
+      width: 150px;
+      padding-right: 10px;
+      white-space: nowrap;
+    }
+
+    /* ── EDUCATION ── */
+    .edu-entry .entry-header {
+      align-items: baseline;
+    }
+
+    /* ── LANGUAGES ── */
+    .lang-line {
+      font-size: 10pt;
+      margin-top: 3px;
+    }
+
+    @media print {
+      body { background: #fff; }
+      .page { padding: 28px 40px; }
+      a { color: #1a1a8c !important; }
+    }
+  </style>
+</head>
+<body>
+<div class="page">
+
+  <!-- NAME -->
+  <div class="name">Mahmoud Walid El-Sayed Hussein</div>
+
+  <!-- CONTACT -->
+  <div class="contact-line">
+    <span>+20 127 298 2447</span>
+    <span>mahmoud.walid.dev</span>
+    <span>Zagazig, Egypt</span>
+    <span><a href="https://www.linkedin.com/in/mahmoud-walidd/" target="_blank">linkedin.com/in/mahmoud-walidd</a></span>
+    <span><a href="https://github.com/mahmoudwalid77532006-art" target="_blank">github.com/mahmoudwalid77532006-art</a></span>
+  </div>
+
+  <hr/>
+
+  <!-- SUMMARY -->
+  <div class="section summary">
+    <div class="section-title">Professional Summary</div>
+    <hr class="thin"/>
+    <p>
+      Computer Science student at Zagazig University with hands-on experience in backend development using Laravel and PHP.
+      Recognized as <strong>Best Member at Google Developer Groups (GDG) – Zagazig</strong> and currently
+      completing professional training at the <strong>National Telecommunication Institute (NTI)</strong>.
+      Proficient in database design, RESTful API development, and object-oriented programming.
+      Passionate about building scalable web applications and continuously improving problem-solving skills.
+    </p>
+  </div>
+
+  <!-- EXPERIENCE -->
+  <div class="section">
+    <div class="section-title">Experience &amp; Involvement</div>
+    <hr class="thin"/>
+
+    <div class="entry">
+      <div class="entry-header">
+        <span class="entry-title">Backend Development Trainee</span>
+        <span class="entry-date">2024 – Present</span>
+      </div>
+      <div class="entry-org">National Telecommunication Institute (NTI) · Egypt</div>
+      <ul>
+        <li>Undergoing structured professional training in backend web development technologies.</li>
+        <li>Gaining practical experience with server-side frameworks, APIs, and industry workflows.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-header">
+        <span class="entry-title">Best Member</span>
+        <span class="entry-date">2024 – Present</span>
+      </div>
+      <div class="entry-org">Google Developer Groups (GDG) · Zagazig, Egypt</div>
+      <ul>
+        <li>Awarded Best Member for active contribution to technical events, workshops, and developer meetups.</li>
+        <li>Collaborated with peers on technology discussions and community-driven learning initiatives.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-header">
+        <span class="entry-title">Ambassador</span>
+        <span class="entry-date">2024 – Present</span>
+      </div>
+      <div class="entry-org">IEEE Student Branch · Zagazig University, Egypt</div>
+      <ul>
+        <li>Representing the IEEE Student Branch and promoting technical culture among university peers.</li>
+        <li>Supporting the organization of technical events, seminars, and community engagement activities.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- EDUCATION -->
+  <div class="section">
+    <div class="section-title">Education</div>
+    <hr class="thin"/>
+
+    <div class="entry edu-entry">
+      <div class="entry-header">
+        <span class="entry-title">Bachelor of Science in Computer Science</span>
+        <span class="entry-date">2023 – Present</span>
+      </div>
+      <div class="entry-org">Zagazig University, Faculty of Computers and Information · Zagazig, Egypt</div>
+      <ul>
+        <li>Currently in the Second Year · Age: 20</li>
+        <li>Relevant coursework: Data Structures, Object-Oriented Programming, Database Systems, Problem Solving</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- PROJECTS -->
+  <div class="section">
+    <div class="section-title">Projects</div>
+    <hr class="thin"/>
+
+    <div class="project-entry">
+      <div class="entry-header">
+        <span class="entry-title">Library System</span>
+        <a class="project-link" href="https://mahmoudwalid77532006-art.github.io/library/" target="_blank">mahmoudwalid77532006-art.github.io/library/</a>
+      </div>
+    </div>
+
+    <div class="project-entry">
+      <div class="entry-header">
+        <span class="entry-title">Online Store</span>
+        <a class="project-link" href="https://mahmoudwalid77532006-art.github.io/online-store/" target="_blank">mahmoudwalid77532006-art.github.io/online-store/</a>
+      </div>
+    </div>
+
+    <div class="project-entry">
+      <div class="entry-header">
+        <span class="entry-title">Sign Up Form</span>
+        <a class="project-link" href="https://mahmoudwalid77532006-art.github.io/sign-up/" target="_blank">mahmoudwalid77532006-art.github.io/sign-up/</a>
+      </div>
+    </div>
+
+    <div class="project-entry">
+      <div class="entry-header">
+        <span class="entry-title">Avatar Project</span>
+        <a class="project-link" href="https://mahmoudwalid77532006-art.github.io/Avatar/" target="_blank">mahmoudwalid77532006-art.github.io/Avatar/</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- SKILLS -->
+  <div class="section">
+    <div class="section-title">Technical Skills</div>
+    <hr class="thin"/>
+    <table class="skills-table">
+      <tr>
+        <td>Backend</td>
+        <td>Laravel, PHP, REST APIs, MySQL</td>
+      </tr>
+      <tr>
+        <td>Frontend</td>
+        <td>HTML5, CSS3, Bootstrap</td>
+      </tr>
+      <tr>
+        <td>Programming</td>
+        <td>C++, Object-Oriented Programming (OOP), Data Structures</td>
+      </tr>
+      <tr>
+        <td>Tools</td>
+        <td>Git, GitHub, Problem Solving</td>
+      </tr>
+    </table>
+  </div>
+
+  <!-- LANGUAGES -->
+  <div class="section">
+    <div class="section-title">Languages</div>
+    <hr class="thin"/>
+    <div class="lang-line"><strong>Arabic</strong> — Native &nbsp;|&nbsp; <strong>English</strong> — Good</div>
+  </div>
+
+</div>
+</body>
+</html>
